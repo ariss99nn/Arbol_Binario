@@ -1,0 +1,65 @@
+[
+    {
+        "isbn": 9780061965487,
+        "titulo": "Cien años de soledad",
+        "autor": "Gabriel García Márquez",
+        "genero": "Novela",
+        "ejemplares": 3,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780009",
+        "seccion": "Sala A - Estante 1"
+    },
+    {
+        "isbn": 9780060850524,
+        "titulo": "Brave New World",
+        "autor": "Aldous Huxley",
+        "genero": "Distopía",
+        "ejemplares": 1,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780028",
+        "seccion": "Sala C - Estante 7"
+    },
+    {
+        "isbn": 9780374528379,
+        "titulo": "El nombre de la rosa",
+        "autor": "Umberto Eco",
+        "genero": "Misterio",
+        "ejemplares": 2,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780021",
+        "seccion": "Sala B - Estante 4"
+    },
+    {
+        "isbn": 9780316769174,
+        "titulo": "El cazador oculto",
+        "autor": "J.D. Salinger",
+        "genero": "Novela",
+        "ejemplares": 4,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780025",
+        "seccion": "Sala A - Estante 2"
+    },
+    {
+        "isbn": 9780141187761,
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "genero": "Distopía",
+        "ejemplares": 5,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780030",
+        "seccion": "Sala C - Estante 7"
+    },
+    {
+        "isbn": 9780743273565,
+        "titulo": "El gran Gatsby",
+        "autor": "F. Scott Fitzgerald",
+        "genero": "Novela",
+        "ejemplares": 2,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780033",
+        "seccion": "Sala A - Estante 3"
+    },
+    {
+        "isbn": 9780385333481,
+        "titulo": "Crimen y castigo",
+        "autor": "Fyodor Dostoevski",
+        "genero": "Clásico",
+        "ejemplares": 3,
+        "fecha_adquisicion": "2026-02-19T15:26:54.780035",
+        "seccion": "Sala D - Estante 1"
+    }
+]
